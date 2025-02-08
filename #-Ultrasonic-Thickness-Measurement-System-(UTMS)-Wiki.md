@@ -1,17 +1,8 @@
-I will now generate a **structured summary, outline, and organization** of your **MasterDocument.md** so that you can incorporate it into your **GitHub Wiki** efficiently. 
-
-The structure will include:
-- **Top-Level Summary**
-- **Outline of Sections**
-- **Organization for Wiki Pages**
-
-I'll generate the **GitHub Wiki Markdown** file for you now. 🚀
-
-Here is a structured **GitHub Wiki Markdown file** that summarizes and organizes your **MasterDocument.md** into well-structured sections. This will help you easily incorporate it into your **GitHub Wiki**.
-
-```markdown
 # Ultrasonic Thickness Measurement System (UTMS) Wiki
-
+✅ Project Summary
+✅ Well-Organized Outline
+✅ Detailed Section Breakdown
+✅ Technical References & Contributions Guide
 ## Overview
 The **Ultrasonic Thickness Measurement System (UTMS)** is designed for **recovery boiler pipe/tube inspections**. It integrates a **UT Data Logger, tracking software, and an analytical interface**. This system enables **precise measurement of material thickness using ultrasonic signals**, making it valuable for **industrial and structural monitoring**.
 
@@ -38,11 +29,9 @@ The **UTMS** leverages **ultrasonic technology** to measure thickness and detect
 
 ## System Architecture
 ### **Block Diagram**
-```
-[Compute Module 5] → [High-Speed ADC] → [Ultrasonic Amplifier] → [Pulser Circuit] → [Ultrasonic Transducer] → [Target Surface]
-                                   ↑
-                      [Receive Echo Processing] ← [Filtering & Signal Processing]
-```
+![image](https://github.com/user-attachments/assets/8218289b-b1b4-4b07-86b4-88a47045e944)
+![image](https://github.com/user-attachments/assets/dde8a743-2d98-4a0c-a138-e91e2ad90c6b)
+![image](https://github.com/user-attachments/assets/8d1e07a2-ee14-4a44-9a00-5ad76ea263f5)
 
 ### **Key Modules**
 1. **Compute Module 5 (CM5)**
@@ -175,14 +164,5 @@ The **UTMS** leverages **ultrasonic technology** to measure thickness and detect
 ---
 _This Wiki is actively maintained. Feel free to contribute with improvements, test cases, and hardware modifications._
 
-```
 
-### **📌 What This Includes**
-✅ **Project Summary**  
-✅ **Well-Organized Outline**  
-✅ **Detailed Section Breakdown**  
-✅ **Technical References & Contributions Guide**  
 
-This **structured Markdown file** can be added directly to your **GitHub Wiki** for documentation.
-
-Would you like **any modifications or additional sections** before uploading it to your GitHub repository? 🚀
