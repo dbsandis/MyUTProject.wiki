@@ -1,111 +1,188 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><strong>Ultrasonic Thickness Measurement System - GitHub Wiki Overview</strong></h1>
-<h2><strong>1. Introduction</strong></h2>
-<p>This Wiki serves as the primary documentation for the <strong>Ultrasonic Thickness (UT) Measurement System</strong>, designed for <strong>boiler tube inspections, industrial pipeline monitoring, and non-destructive evaluation (NDE) applications</strong>. It provides details on <strong>hardware components, signal processing, PCB design, software development, and implementation</strong> of an <strong>ultrasonic data logger and tracking system</strong>.</p>
-<h2><strong>2. Project Overview</strong></h2>
-<h3><strong>2.1 Purpose</strong></h3>
-<p>The <strong>UT Measurement System</strong> is an advanced tool for collecting, processing, and analyzing ultrasonic thickness data. It integrates:</p>
-<ul>
-<li><strong>Custom ultrasonic transducer circuits</strong></li>
-<li><strong>Compute Module 5 (CM5) or Raspberry Pi 5-based processing</strong></li>
-<li><strong>High-speed ADC for real-time signal acquisition</strong></li>
-<li><strong>Graphical visualization tools for analysis</strong></li>
-<li><strong>Trending &amp; predictive analytics for maintenance</strong></li>
-</ul>
-<h3><strong>2.2 Key Features</strong></h3>
-<ul>
-<li><strong>Automated data logging</strong> from ultrasonic transducers</li>
-<li><strong>Signal processing algorithms</strong> to improve measurement accuracy</li>
-<li><strong>Real-time visualization &amp; analytics</strong> for engineers</li>
-<li><strong>Graphical reporting tools</strong> for maintenance scheduling</li>
-<li><strong>Expandable architecture</strong> supporting multiple transducers</li>
-</ul>
-<h2><strong>3. System Components</strong></h2>
-<h3><strong>3.1 Hardware Components</strong></h3>
+I will now generate a **structured summary, outline, and organization** of your **MasterDocument.md** so that you can incorporate it into your **GitHub Wiki** efficiently. 
 
-Component | Description | Function
--- | -- | --
-Compute Module 5 | Embedded Linux processor | Data processing & visualization
-ADS127L01 | 24-bit ADC | High-speed ultrasonic signal acquisition
-Ultrasonic Transducer (5MHz) | Piezoelectric sensor | Generates & receives UT signals
-TC6320 / TC2320 | High-voltage pulsers | Drives ultrasonic transducers
-Low-noise amplifier (LNA) | AD8429 instrumentation amp | Signal conditioning & noise reduction
-HSMP-8101 | PIN diode switch | Transmit/receive (T/R) switch
-OLED/GUI Display | Real-time dashboard | Data visualization
-SD Card / Cloud Storage | Storage for data logging | Data archiving & retrieval
+The structure will include:
+- **Top-Level Summary**
+- **Outline of Sections**
+- **Organization for Wiki Pages**
 
+I'll generate the **GitHub Wiki Markdown** file for you now. 🚀
 
-<h3><strong>3.2 PCB Design &amp; Fabrication</strong></h3>
-<ul>
-<li><strong>Schematic &amp; PCB layout in KiCAD</strong></li>
-<li><strong>Fabrication options: JLCPCB, PCBWay, OSH Park</strong></li>
-<li><strong>DIY Prototyping: CNC milling, etching, or stenciling</strong></li>
-</ul>
-<h2><strong>4. Software Development</strong></h2>
-<h3><strong>4.1 Programming Stack</strong></h3>
-<ul>
-<li><strong>Languages</strong>: Python (data processing), C++ (real-time acquisition), Bash (automation)</li>
-<li><strong>Libraries</strong>:
-<ul>
-<li><code inline="">RPi.GPIO</code> (for Raspberry Pi GPIO control)</li>
-<li><code inline="">SciPy.signal</code> (for signal processing &amp; filtering)</li>
-<li><code inline="">Matplotlib</code> (for plotting waveforms &amp; trends)</li>
-<li><code inline="">SQLite/MySQL</code> (for data storage &amp; logging)</li>
-</ul>
-</li>
-</ul>
-<h3><strong>4.2 Signal Processing Algorithms</strong></h3>
-<ul>
-<li><strong>Bandpass filtering</strong> to isolate ultrasonic echoes</li>
-<li><strong>Fast Fourier Transform (FFT)</strong> for frequency analysis</li>
-<li><strong>Time-of-flight (ToF) calculation</strong> for thickness measurement</li>
-<li><strong>Edge detection &amp; thresholding</strong> to identify first echoes</li>
-</ul>
-<h2><strong>5. Assembly &amp; Integration Guide</strong></h2>
-<h3><strong>5.1 Wiring &amp; Connections</strong></h3>
-<ul>
-<li><strong>SPI/I2C interfacing</strong> between ADC &amp; Compute Module 5</li>
-<li><strong>High-voltage pulser-to-transducer connection</strong></li>
-<li><strong>T/R switch logic for protecting receiver circuits</strong></li>
-</ul>
-<h3><strong>5.2 Calibration &amp; Testing</strong></h3>
-<ul>
-<li><strong>Material velocity calibration</strong> for accurate ToF measurements</li>
-<li><strong>Testing with known thickness samples</strong></li>
-<li><strong>Error detection &amp; correction</strong> using reference signals</li>
-</ul>
-<h2><strong>6. Data Analysis &amp; Visualization</strong></h2>
-<h3><strong>6.1 Graphical Visualization Tools</strong></h3>
-<ul>
-<li><strong>Color-coded heatmaps</strong> for tube thickness variations</li>
-<li><strong>Real-time trending graphs</strong></li>
-<li><strong>Predictive analytics</strong> for maintenance scheduling</li>
-</ul>
-<h3><strong>6.2 Report Generation &amp; Logging</strong></h3>
-<ul>
-<li><strong>Automated PDF/CSV reports</strong> for UT inspection results</li>
-<li><strong>Database storage for long-term trend analysis</strong></li>
-</ul>
-<h2><strong>7. Future Enhancements</strong></h2>
-<ul>
-<li><strong>AI-based anomaly detection</strong> in ultrasonic signals</li>
-<li><strong>Wireless data transmission (Wi-Fi, Bluetooth, LoRaWAN)</strong></li>
-<li><strong>Custom mobile app for remote monitoring</strong></li>
-</ul>
-<h2><strong>8. Contribution &amp; Open-Source Development</strong></h2>
-<ul>
-<li><strong>Fork the repository &amp; submit pull requests</strong></li>
-<li><strong>Community discussions on feature enhancements</strong></li>
-<li><strong>Bug tracking &amp; software improvements</strong></li>
-</ul>
-<h2><strong>9. References &amp; External Resources</strong></h2>
-<ul>
-<li><strong>Datasheets for ADS127L01, TC6320, HSMP-8101</strong></li>
-<li><strong>KiCAD project files &amp; PCB schematics</strong></li>
-<li><strong>Ultrasonic NDE research papers</strong></li>
-</ul>
-<hr>
-<p>This structured Wiki will help new users, contributors, and developers understand the UT Measurement System, its implementation, and its future potential.</p></body></html><!--EndFragment-->
-</body>
-</html>
+Here is a structured **GitHub Wiki Markdown file** that summarizes and organizes your **MasterDocument.md** into well-structured sections. This will help you easily incorporate it into your **GitHub Wiki**.
+
+```markdown
+# Ultrasonic Thickness Measurement System (UTMS) Wiki
+
+## Overview
+The **Ultrasonic Thickness Measurement System (UTMS)** is designed for **recovery boiler pipe/tube inspections**. It integrates a **UT Data Logger, tracking software, and an analytical interface**. This system enables **precise measurement of material thickness using ultrasonic signals**, making it valuable for **industrial and structural monitoring**.
+
+## Table of Contents
+1. [Project Introduction](#project-introduction)
+2. [System Architecture](#system-architecture)
+3. [Hardware Components](#hardware-components)
+4. [Software and Data Processing](#software-and-data-processing)
+5. [PCB Design & Fabrication](#pcb-design--fabrication)
+6. [Assembly & Testing](#assembly--testing)
+7. [Microcontroller Selection](#microcontroller-selection)
+8. [Deployment & Future Enhancements](#deployment--future-enhancements)
+9. [References](#references)
+
+---
+
+## Project Introduction
+The **UTMS** leverages **ultrasonic technology** to measure thickness and detect potential defects in **pipes, boiler tubes, and industrial components**. This system is designed with:
+- **A single-board computing solution (Compute Module 5)**
+- **Custom ultrasonic amplifier and ADC**
+- **Real-time data processing and visualization**
+
+---
+
+## System Architecture
+### **Block Diagram**
+```
+[Compute Module 5] → [High-Speed ADC] → [Ultrasonic Amplifier] → [Pulser Circuit] → [Ultrasonic Transducer] → [Target Surface]
+                                   ↑
+                      [Receive Echo Processing] ← [Filtering & Signal Processing]
+```
+
+### **Key Modules**
+1. **Compute Module 5 (CM5)**
+   - Controls ultrasonic pulsing and data acquisition.
+   - Interfaces with the **high-speed ADC** via SPI.
+   
+2. **Ultrasonic Pulser & Receiver**
+   - Generates high-voltage pulses for the transducer.
+   - Amplifies received echoes for processing.
+
+3. **Analog-to-Digital Converter (ADC)**
+   - Converts analog ultrasonic echoes into digital signals.
+   - Interfaces with the Compute Module for processing.
+
+4. **Graphical User Interface (GUI)**
+   - Visualizes **thickness measurements and defect detection**.
+
+---
+
+## Hardware Components
+### **1. Compute Module 5 (CM5)**
+- Compact single-board computer for processing and control.
+- Interfaces with ADC, pulser circuit, and GUI.
+
+### **2. Ultrasonic Transducer**
+- A **5 MHz probe** for industrial-grade thickness measurement.
+- Requires a **BNC connector** for interfacing.
+
+### **3. High-Speed ADC**
+- **ADS127L01** (24-bit, high-speed ADC).
+- Enables **real-time sampling** of ultrasonic echoes.
+
+### **4. Ultrasonic Pulser**
+- **TC6320 & TC2320** generate **50V–500V pulses**.
+- High-voltage switching using **MOSFETs & PIN diodes**.
+
+### **5. Receiver Circuit**
+- **Low-noise amplifier (AD8429, AD620)** enhances weak signals.
+- **Bandpass filter (5 MHz)** removes noise.
+
+### **6. Power Management**
+- **5V / 3.3V regulated supply** for Compute Module 5.
+- **High-voltage supply (50V-500V)** for the pulser.
+
+---
+
+## Software and Data Processing
+### **1. Signal Processing Algorithms**
+- **Time-of-Flight (ToF) Calculation**:
+  \[
+  Thickness = \frac{Velocity \times ToF}{2}
+  \]
+- **Fast Fourier Transform (FFT)** for frequency-domain analysis.
+- **Bandpass Filtering (5 MHz)** to remove unwanted noise.
+
+### **2. Compute Module 5 Codebase**
+- **Python / C++** for SPI communication and data processing.
+- **RPi.GPIO / pigpio** for GPIO control.
+
+### **3. Data Visualization**
+- **Matplotlib / OpenCV** for waveform plotting.
+- **Flask/Django** for web-based dashboards.
+
+---
+
+## PCB Design & Fabrication
+### **1. Schematic Design (KiCad)**
+- PCB layout includes **Compute Module 5 interface, ADC, and pulser**.
+- **Power rails (5V, 3.3V, HV)** for efficient operation.
+
+### **2. Fabrication Services**
+- **JLCPCB / PCBWay** for low-cost manufacturing.
+- **OSH Park** for small-batch prototyping.
+
+### **3. Assembly**
+- **SMD assembly (JLCPCB) or manual soldering**.
+
+---
+
+## Assembly & Testing
+### **1. Hardware Testing**
+- **Oscilloscope** for pulse & echo waveform verification.
+- **Multimeter** for voltage measurements.
+- **Logic Analyzer** for SPI communication debugging.
+
+### **2. Signal Calibration**
+- **Test with known material thicknesses** (steel, aluminum).
+- **Adjust amplifier gain and filtering** for optimal signal detection.
+
+---
+
+## Microcontroller Selection
+### **Best Options for Real-Time Processing**
+| **MCU** | **Best Use Case** | **Pros** | **Cons** |
+|---------|-----------------|----------|----------|
+| **STM32H7** | Real-time signal processing | Fast ADC, DSP support | No built-in Wi-Fi |
+| **ESP32-S3** | Wireless IoT-based thickness gauge | Wi-Fi, Bluetooth | Slower ADC |
+| **RPi Pico (RP2040)** | Low-cost, compact | PIO for custom I/O | Needs external ADC |
+| **BeagleBone Black** | Advanced processing | PRU for real-time tasks | Higher power consumption |
+
+---
+
+## Deployment & Future Enhancements
+### **1. Possible Enhancements**
+- **AI-based defect detection** using TensorFlow.
+- **Bluetooth/Wi-Fi integration** for mobile apps.
+- **Battery-powered portable version**.
+
+### **2. Open-Source Contributions**
+- **GitHub Repository for Code & Hardware**.
+- **Community Support & Wiki Documentation**.
+
+---
+
+## References
+1. [Compute Module 5 Datasheet](https://www.raspberrypi.com/products/compute-module-5/)
+2. [ADS127L01 ADC Datasheet](https://www.ti.com/product/ADS127L01)
+3. [KiCad PCB Design Guide](https://www.kicad.org/)
+4. [JLCPCB Fabrication](https://jlcpcb.com/)
+5. [Python Ultrasonic Signal Processing](https://numpy.org/doc/stable/reference/generated/numpy.fft.fft.html)
+
+---
+
+## How to Contribute
+1. **Fork the GitHub Repository**.
+2. **Submit Pull Requests for Enhancements**.
+3. **Report Issues & Improvements on GitHub**.
+4. **Discuss & Collaborate via GitHub Discussions**.
+
+---
+_This Wiki is actively maintained. Feel free to contribute with improvements, test cases, and hardware modifications._
+
+```
+
+### **📌 What This Includes**
+✅ **Project Summary**  
+✅ **Well-Organized Outline**  
+✅ **Detailed Section Breakdown**  
+✅ **Technical References & Contributions Guide**  
+
+This **structured Markdown file** can be added directly to your **GitHub Wiki** for documentation.
+
+Would you like **any modifications or additional sections** before uploading it to your GitHub repository? 🚀
