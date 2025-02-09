@@ -67,3 +67,35 @@ I will generate this diagram now.</p>
 <p>Let me know how you’d like to proceed! 🚀</p></body></html><!--EndFragment-->
 </body>
 </html>
+
+Here is the **detailed wiring diagram** for connecting the **STM32H7 microcontroller** with the **AD9238 high-speed ADC**, **ultrasonic transducer**, **high-voltage pulser**, **clock source**, and **Raspberry Pi 5**.
+
+---
+
+### **🔹 Wiring Breakdown**
+#### **1️⃣ Ultrasonic Transducer (5 MHz) → High-Voltage Pulser (TC6320/TC2320)**
+- The **transducer** sends and receives ultrasonic signals.
+- The **pulser** generates +100V / -100V pulses to excite the transducer.
+
+#### **2️⃣ High-Voltage Pulser → High-Speed ADC (AD9238 - 65 MSPS)**
+- The received echo signals are converted to low-voltage signals.
+- These signals are fed into the **ADC** for digitization.
+
+#### **3️⃣ ADC (AD9238) → STM32H7**
+- **ADC Digital Output Pins** → **STM32H7 GPIO or SPI/Parallel Interface**
+- **ADC Clock Input** ← **40 MHz Oscillator** (to ensure accurate sampling)
+
+#### **4️⃣ STM32H7 → Raspberry Pi 5**
+- **SPI/UART Communication** is used to transfer thickness measurements.
+- **Raspberry Pi 5 logs, visualizes, and analyzes the UT data.**
+
+#### **5️⃣ 40 MHz Clock Source**
+- Provides **precise timing** for both **ADC and STM32**.
+
+---
+
+### **Next Steps**
+✅ **Would you like me to generate a wiring table with specific pin numbers for STM32 & ADC?**  
+✅ **Do you need STM32 firmware code for ADC sampling and TOF calculations?**  
+
+Let me know how you'd like to proceed! 🚀
