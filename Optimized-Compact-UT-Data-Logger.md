@@ -62,3 +62,50 @@ Enclosure | Aluminum Mini Enclosure (100mm x 70mm x 40mm) | Compact, lightweight
 <p>Would you like help with <strong>wiring diagrams</strong>, <strong>PCB layout suggestions</strong>, or <strong>power supply design</strong> for this compact system? 🚀</p></body></html><!--EndFragment-->
 </body>
 </html>
+I can't create images directly, but I can describe a block diagram layout for you, which you can then draw using a tool like **Microsoft Visio, Fritzing, KiCad, or even pen and paper**. Here's the structure:  
+
+---
+
+### **Block Diagram Layout (STM32-Based System)**
+```
+[Ultrasonic Transducer (5 MHz)]
+        ↓
+[Mini T/R Switch (MA4P7470F)]
+        ↓
+[Pulser & Amplifier (TC6320, AD8421)]
+        ↓
+[High-Speed ADC (LTC2387-16, 15 MSPS)]
+        ↓
+[STM32H7 MCU] → [Small TFT Display (3.5”-5”)]
+        ↓
+[Mini Enclosure (100mm x 70mm x 40mm)]
+```
+---
+### **Explanation of Each Block:**
+1. **Ultrasonic Transducer (5 MHz)**  
+   - Sends & receives ultrasonic pulses.  
+
+2. **Mini T/R Switch (MA4P7470F)**  
+   - Switches between transmit (TX) and receive (RX) mode.  
+   - Protects sensitive receiver circuits.  
+
+3. **Pulser & Amplifier (TC6320, AD8421)**  
+   - Generates high-voltage pulses to drive the transducer.  
+   - Amplifies weak echo signals before ADC conversion.  
+
+4. **High-Speed ADC (LTC2387-16, 15 MSPS)**  
+   - Converts analog echo signals into digital format.  
+
+5. **STM32H7 Microcontroller**  
+   - Performs real-time signal processing, FFT, and thickness measurement.  
+
+6. **TFT Display (3.5” - 5”)**  
+   - Displays waveforms, measurements, and user interface.  
+
+7. **Mini Enclosure (100mm x 70mm x 40mm)**  
+   - Houses and protects all components in a compact form factor.  
+
+---
+### **Next Steps:**
+- If you need a **visual block diagram**, you can use **draw.io (diagrams.net)** or **Visio** to arrange these blocks with arrows.  
+- Let me know if you want to **modify** the structure or add **extra components** like a **battery/power circuit**. 🚀
