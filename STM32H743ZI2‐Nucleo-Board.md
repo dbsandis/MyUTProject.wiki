@@ -7,6 +7,13 @@ Since **STM32H743ZI** is the best fit for your data logger, let’s map out its 
 ## **1️⃣ Development Board Recommendation**  
 
 The **best dev board** for your project is the **STM32H743ZI-Nucleo**:  
+This product is
+
+Obsolete
+. 
+We recommend you that replacement part: 
+
+[NUCLEO-H753ZI](https://www.st.com/en/evaluation-tools/nucleo-h753zi.html)
 
 ### ✅ **Why Choose NUCLEO-H743ZI2?**  
 ✔ **Powered by STM32H743ZI (480MHz, Cortex-M7)**  
