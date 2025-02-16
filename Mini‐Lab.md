@@ -120,3 +120,60 @@ Your mini-lab setup using the **NUCLEO-H753ZI** is well-structured for developme
 
 ## **Conclusion**
 This mini-lab setup lets you prototype **real-time ultrasonic logging, signal processing, and AI-enhanced analysis** using **the NUCLEO-H753ZI and Raspberry Pi 5 CM5**. You can now refine firmware, optimize data handling, and scale the system for field use! 🚀
+You're designing a power management circuit for your **Ultrasonic Data Logger** in **KiCad**, incorporating a **Li-Ion 3.7V (2500mAh) battery** with a **boost converter and LDO** for efficient power distribution.
+
+### **Steps to Add the Battery Symbol in KiCad**
+1. **Open KiCad's Schematic Editor**.
+2. **Press "A"** to add a symbol and search for:
+   - **Battery:** `Device:Battery_Cell`
+   - Choose a **single-cell Li-Ion** symbol.
+3. Place it and rename it **BAT_3.7V**.
+
+### **Power Management Circuit Design**
+Your power design needs:
+1. **Battery Charging**: TP4056 or MCP73831 (Li-Ion charge controller).
+2. **Boost Converter** (for 5V or higher rails):
+   - **MT3608 (5V, 1.2A)**
+   - **XL6009 (Up to 12V)**
+   - **MP1584 (Adjustable 2A)**
+3. **LDO Regulators** (for stable voltages like 3.3V for STM32):
+   - **AMS1117-3.3V** (Simple but 1A max)
+   - **MIC5219-3.3V** (Better efficiency, low dropout)
+
+---
+
+### **Power Circuit Connections**
+- **Battery (3.7V) → TP4056 → Boost Converter (5V/12V) → LDO (3.3V) → STM32 + Peripherals**
+- **Boost converter output (5V) → Raspberry Pi 5 CM**
+- **LDO (3.3V) → STM32H743ZI**
+
+### **Schematic Setup in KiCad**
+1. **Battery (BAT_3.7V)**
+   - **Positive Terminal → TP4056 IN+**
+   - **Negative Terminal → GND**
+   
+2. **TP4056 (Charge Controller)**
+   - **IN+ → USB 5V / Solar Panel**
+   - **OUT+ → Boost Converter Input**
+   - **OUT- → GND**
+
+3. **Boost Converter (MT3608 or MP1584)**
+   - **VIN → TP4056 OUT+**
+   - **VOUT → 5V Rail (for Raspberry Pi & Peripherals)**
+   - **GND → Common Ground**
+
+4. **LDO Regulator (AMS1117-3.3V)**
+   - **VIN → 5V Boost Output**
+   - **VOUT → 3.3V STM32H743ZI**
+   - **GND → Common Ground**
+
+---
+
+### **Next Steps**
+1. **Create KiCad schematic components**: If a part isn’t available, create custom symbols for TP4056, Boost Converter, and LDO.
+2. **PCB Layout**: Place power components near each other, ensuring proper ground planes.
+3. **Simulate Power Consumption**: Validate battery life for 2500mAh.
+
+---
+
+Would you like me to generate the **KiCad symbol library file** for these components? Or do you need help with specific **PCB layout guidelines**? 🚀
