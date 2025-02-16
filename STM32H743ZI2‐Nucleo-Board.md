@@ -108,3 +108,5 @@ void SPI1_Init(void) {
 4️⃣ **Integrate Raspberry Pi 5 CM for AI & Cloud Logging**  
 
 💡 **Would you like a full PCB schematic with STM32H743ZI & ADC integration?** 🚀
+
+[nucleo-h753zi.pdf](https://github.com/user-attachments/files/18814952/nucleo-h753zi.pdf)
