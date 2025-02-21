@@ -98,4 +98,51 @@ Here is the **detailed wiring diagram** for connecting the **STM32H7 microcontro
 ✅ **Would you like me to generate a wiring table with specific pin numbers for STM32 & ADC?**  
 ✅ **Do you need STM32 firmware code for ADC sampling and TOF calculations?**  
 
-Let me know how you'd like to proceed! 🚀
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p>Here's a <strong>merged and optimized parts list</strong> for your <strong>STM32-based Ultrasonic Data Logger</strong>, ensuring all components are included while removing duplicates. I've also categorized them for clarity.</p>
+<hr>
+<h1><strong>🔹 Final Parts List for STM32-Based Ultrasonic Data Logger</strong></h1>
+
+Category | Component | Description | Estimated Cost (USD) | Quantity | Supplier | Total Cost (USD)
+-- | -- | -- | -- | -- | -- | --
+Waveform Generation & Control | CPLD (Waveform Generator) | Programmable logic device for waveform generation | $25.00 | 1 | Mouser/Digi-Key | $25.00
+  | 40 MHz Crystal Oscillator | Clock signal generation for CPLD or FPGA | $1.00 | 1 | Mouser/Digi-Key | $1.00
+  | MD1812/MD1813 (Logic Buffer) | High-speed logic buffer IC for pulser control | $15.00 | 1 | Texas Instruments/Mouser | $15.00
+  | STM32 Microcontroller | Handles TOF measurement, ADC control, and communication | $25 - $40 | 1 | Mouser/Digi-Key | $25 - $40
+Signal Processing & ADC | High-Speed ADC (≥5 MSPS) | Converts ultrasonic echo signals for TOF measurement | $30 - $50 | 1 | Mouser/Digi-Key | $30 - $50
+  | Buffer Amplifier (e.g., ADA4927-1) | Matches impedance and conditions signal before ADC | $5 - $15 | 1 | Mouser/Digi-Key | $5 - $15
+  | Voltage Reference | Ensures ADC accuracy | $3 - $5 | 1 | Mouser/Digi-Key | $3 - $5
+  | Level Shifter (If needed) | Converts STM32 3.3V logic to 5V for compatibility | $3 - $5 | 1 | Mouser/Digi-Key | $3 - $5
+Ultrasonic Pulser & Transducer | TC6320 (High-Voltage Pulser) | Generates positive high-voltage pulses | $20.00 | 1 | Mouser/Digi-Key | $20.00
+  | TC2320 (High-Voltage Pulser) | Generates negative high-voltage pulses | $20.00 | 1 | Mouser/Digi-Key | $20.00
+  | 5 MHz Ultrasonic Transducer | Piezoelectric transducer for ultrasonic waves | $50.00 | 1 | Olympus/Ultrasonic Supplier | $50.00
+Passive Components | 0.22 µF Capacitor | Decoupling capacitor for MD1812/13 | $0.10 | 4 | Mouser/Digi-Key | $0.40
+  | 0.47 µF Capacitor | Decoupling capacitor for pulsers | $0.20 | 4 | Mouser/Digi-Key | $0.80
+  | 10 nF Capacitor | Coupling capacitor for pulsers | $0.10 | 4 | Mouser/Digi-Key | $0.40
+  | 1 µF Capacitor | Coupling capacitor for HVout to transducer | $0.50 | 2 | Mouser/Digi-Key | $1.00
+  | 10 kΩ Resistor | Pull-down resistor for logic control | $0.05 | 10 | Mouser/Digi-Key | $0.50
+  | Schottky Diode (e.g., 1N5819) | For signal protection | $0.20 | 4 | Mouser/Digi-Key | $0.80
+Power & Connectivity | Power Supply Module (+10V, -10V) | Dual output power supply module | $30.00 | 1 | Amazon/Mouser | $30.00
+  | Fast Storage (If required) | Logs high-speed data if Raspberry Pi isn’t fast enough | $5 - $15 | 1 | Amazon/Mouser | $5 - $15
+  | Pin Headers | For connecting components | $2.00 | 10 | Amazon/Mouser | $20.00
+  | Screw Terminals | For securing connections | $1.00 | 5 | Amazon/Mouser | $5.00
+Debugging & Expandability | LED Indicators | Status and diagnostic LEDs | $0.20 | 4 | Mouser/Digi-Key | $0.80
+  | Jumper (JP) | Configurable jumper for transducer settings | $0.50 | 2 | Mouser/Digi-Key | $1.00
+
+
+<hr>
+<h1><strong>💰 Total Estimated Cost:</strong></h1>
+<ul>
+<li><strong>Minimum:</strong> ~$191.70</li>
+<li><strong>Maximum (including additional STM32, ADC, and buffer amp costs):</strong> ~$260.00</li>
+</ul>
+<hr>
+<h1><strong>🔹 Key Enhancements</strong></h1>
+<p>✅ <strong>Integrated STM32</strong> for control, reducing CPLD workload.<br>
+✅ <strong>Added High-Speed ADC &amp; Buffer Amplifier</strong> for improved ultrasonic signal acquisition.<br>
+✅ <strong>Ensured compatibility</strong> (voltage references, level shifter if needed).<br>
+✅ <strong>Storage option (Fast Storage/MicroSD)</strong> if Raspberry Pi is too slow for real-time logging.</p>
+<p>Would you like additional <strong>PCB layout suggestions</strong> or <strong>firmware development guidance</strong> for STM32? 😊</p></body></html><!--EndFragment-->
+</body>
+</html>
